@@ -18,7 +18,7 @@ npm run dev
 
 1. Загрузите содержимое `sharfik-analysis` в Git-репозиторий и импортируйте его в Vercel через **Add New → Project**.
 2. Если в репозитории лежит вся папка `ifhabr`, выберите **Root Directory: `sharfik-analysis`**. Если корень репозитория уже совпадает с этой папкой, оставьте `.`.
-3. Настройки заданы в `vercel.json`: **Framework: Next.js**, **Install: `npm ci`**, **Build: `npm run build`**, **Output: `out`**. Node.js — **26.x**.
+3. Настройки заданы в `vercel.json`: **Framework: Next.js**, **Install: `npm ci`**, **Build: `npm run build`**, **Output: `.next`**. Node.js — **26.x**. Для адаптера Next.js в Vercel нужна служебная папка `.next`, даже при `output: "export"`; указывать `out` в Output Directory нельзя.
 4. Нажмите **Deploy** и отправьте другу production URL.
 
 Переменные окружения, база данных и аккаунты приложению не нужны. Сборка использует готовый `data/archive.json`. Исходные экспорты чатов для деплоя не нужны и исключены из Git/Vercel ignore-файлами.
